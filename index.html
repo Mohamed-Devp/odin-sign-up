@@ -6,5 +6,89 @@
     <title>Sign-up | The Odin Project</title>
 </head>
 <body class="page">
+    <header class="header page__header">
+        <div class="logo">
+            <img class="logo__img" src="images/odin-lined.png" alt="">
+            Odin
+        </div>
+        <p class="citation">
+            Photo by
+            <a href="https://unsplash.com/@haliewestphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" class="link">
+                Halie West
+            </a>
+            on
+            <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText" class="link">
+                Unsplash
+            </a>
+        </p>
+    </header>
+    <main class="main page__main">
+        <div class="main__content">
+            <h1 class="main__heading">Our online service</h1>
+            <p class="main__text">
+                This is not a real online service! You know you need
+                something like this in your life to help you realize
+                your deepest dreams. Sign-up now to get started.
+            </p>
+            <p class="main__text">
+                You now you want to.
+            </p>
+        </div>
+        <form action="#" method="get" class="form">
+            <div class="form__fields">
+                <h2 class="form__heading">Let's do this</h2>
+                <div class="form__row">
+                    <div class="field">
+                        <label for="first-name" class="label">First name</label>
+                        <input type="text" name="first-name" id="first-name" class="inp" required>
+                    </div>
+                    <div class="field">
+                        <label for="last-name" class="label">Last name</label>
+                        <input type="text" name="last-name" id="last-name" class="inp" required>
+                    </div>
+                </div>
+                <div class="form__row">
+                    <div class="field">
+                        <label for="email" class="label">Email</label>
+                        <input type="email" name="email" id="email" class="inp" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone-number" class="label">Phone number</label>
+                        <input type="tel" name="phone-number" id="phone-number" class="inp" required>
+                    </div>
+                </div>
+                <div class="form__row">
+                    <div class="field">
+                        <label for="pwd" class="label">Password</label>
+                        <input
+                            type="password"
+                            name="pwd"
+                            id="pwd"
+                            class="inp"
+                            required
+                            minlength="6"
+                        />
+                    </div>
+                    <div class="field">
+                        <label for="confirm-pwd" class="label">Confirm password</label>
+                        <input
+                            type="password"
+                            name="confirm-pwd"
+                            id="confirm-pwd"
+                            class="inp"
+                            required
+                            minlength="6"
+                        />
+                    </div>
+                </div>
+            </div>
+            <div class="form__submit">
+                <button class="btn">Create Account</button>
+                <p class="form__login">
+                    Already have an account <a href="#" class="link">Log in</a>
+                </p>
+            </div>
+        </form> 
+    </main>
 </body>
 </html>
