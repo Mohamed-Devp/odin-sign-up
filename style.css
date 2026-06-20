@@ -1,0 +1,36 @@
+/* || RESET */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    padding: 0;
+    border: unset;
+    margin: 0;
+}
+
+html {
+    line-height: 1.5;
+}
+
+img, video {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+p, h1, h2, h3 {
+    overflow-wrap: break-word;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+ul, ol {
+    list-style-type: none;
+}
