@@ -50,3 +50,166 @@ ul, ol {
 html {
     font-family: "Helvetica", sans-serif;
 }
+
+button {
+    cursor: pointer;
+}
+
+/* || BLOCKS */
+
+.page {
+    min-height: 100vh;
+    background-color: hsl(210 20% 98%);
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        url("images/ferns.jpg") no-repeat center / cover, hsl(92 20% 35%);
+}
+
+.page__header {
+    height: 30rem;
+    padding: 6rem 0 1rem 0;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    font-family: "Norse", sans-serif;
+    font-size: 6rem;
+    font-weight: bold;
+    color: hsl(0 100% 100%);
+    background-color: hsl(0 0% 0% / 50%);
+}
+
+.logo__img {
+    width: 6rem;
+}
+
+.citation {
+    font-size: 0.875rem;
+    color: hsl(0 100% 100%);
+}
+
+.header__citation {
+    text-align: center;
+}
+
+.link {
+    color: hsl(92 20% 35%);
+}
+
+.form__link {
+    font-weight: 600;
+}
+
+.link:visited {
+    color: hsl(92 20% 40%);
+}
+
+.link:hover {
+    text-decoration: none;
+}
+
+.page__main {
+    --padding-x: 1rem;
+}
+
+.main__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 3rem var(--padding-x);
+}
+
+.main__heading {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.main__text {
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+.form__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 2rem var(--padding-x);
+    background-color: hsl(0 100% 100%);
+    box-shadow: 4px 4px 8px hsl(0 0% 0% / 15%);
+}
+
+.form__heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.form__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.form__submit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem var(--padding-x);
+}
+
+.form__login {
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: hsl(0 0% 27%);
+}
+
+.inp {
+    padding: 0.25rem 0.75rem;
+    border: 1px solid hsl(220 13% 91%);
+    border-radius: 6px;
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+.inp:focus {
+    outline: 1px solid hsl(229 83% 60%);
+    box-shadow: 4px 4px 6px hsl(0 0% 0% / 25%);
+}
+
+.inp:user-invalid {
+    outline: 1px solid hsl(350 96% 43%);
+}
+
+.btn {
+    padding: 0.75rem 2.5rem;
+    border-radius: 6px;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: hsl(0 100% 100%);
+    background-color: hsl(92 20% 35%);
+}
+
+.btn:hover {
+    background-color: hsl(92 20% 40%);
+}
