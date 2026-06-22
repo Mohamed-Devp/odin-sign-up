@@ -124,6 +124,7 @@ button {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
+    max-width: 75ch;
     padding: 3rem var(--padding-x);
 }
 
@@ -212,4 +213,73 @@ button {
 
 .btn:hover {
     background-color: hsl(92 20% 40%);
+}
+
+/* || MEDIA QUERIES */
+
+@media screen and (min-width: 30rem) {
+    .page__header {
+        height: 32rem;
+        padding-top: 7rem;
+    }
+
+    .page__main {
+        --padding-x: 3rem;
+    }
+}
+
+@media screen and (min-width: 36rem) {
+    .form__row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 48rem) {
+    .form__fields {
+        padding-right: 10%;
+    }
+
+    .form__submit {
+        align-items: flex-start;
+    }
+}
+
+@media screen and (min-width: 64rem) {
+    .page {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .page__header {
+        height: auto;
+    }
+
+    .page__main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 80rem) {
+    .page__header {
+        padding-top: 12rem;
+    }
+
+    .main__heading {
+        font-size: 2.5rem;
+    }
+
+    .main__text {
+        font-size: 1.25rem;
+    }
+
+    .form__fields {
+        padding-right: 30%;
+    }
+
+    .form__row {
+        gap: 5rem;
+    }
 }
